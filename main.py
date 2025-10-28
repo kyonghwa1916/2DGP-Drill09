@@ -25,12 +25,13 @@ def handle_events():
 def reset_world():
     global boy
     #world = []
-    grass = Grass()
+    grass = Grass(400, 50)
     game_world.add_object(grass, 0)
 
     boy = Boy()
     game_world.add_object(boy, 1)
-    grass = Grass()
+
+    grass = Grass(400, 10)
     game_world.add_object(grass, 2)
 
 
